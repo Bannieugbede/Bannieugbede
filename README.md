@@ -134,7 +134,6 @@ React Native, TypeScript, Node.js, PostgreSQL, Paystack, Dojah, and integrated f
 
 🌐 [www.ajocloud.com](https://www.ajocloud.com)
 
-GitHub: [@ajocloud](https://github.com/ajocloud)
 
 ---
 
